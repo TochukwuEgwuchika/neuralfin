@@ -1,9 +1,9 @@
 # TECHNICAL SUMMARY
 
-Ark Capital is a transaction monitoring and financial intelligence MVP
+Neuralfin is a transaction monitoring and financial intelligence MVP
 built to transform imperfect bank email notifications into structured
 financial records, account level monitoring, statistical risk signals
-and evidence based AI insights. It was developed for the Ark Capital
+and evidence based AI insights. It was developed for the Neuralfin
 Stage Two Technical Engineering Assessment, whose central requirement is
 to turn unstructured financial information into reliable, traceable and
 actionable business intelligence.
