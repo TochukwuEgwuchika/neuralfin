@@ -1,0 +1,477 @@
+﻿Message-ID,From,To,Date,Subject,Content-Type,Body
+<txn097@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 10:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 2,100,000.00
+Transaction Date: 02-Jan-2027 10:00 WAT
+Narration: Transfer to XYZ Suppliers
+Reference: TXN097
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<service-update-b2@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 20:00:00 +0100",Monthly service update,text/plain,"Dear Customer,
+Our service update is now available. Your account has not been debited or credited.
+Thank you.
+"
+<resend-hb091-b2@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 08:01:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Withdrawal posted: ₦450,000.00
+Value Date: 31/12/2026 04:05 PM WAT
+Description: Bank and operational fees
+Txn ID: HB091
+Bal: ₦14,880,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn100@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 09:02:00 +0100",Bank A Credit Alert - Acct *1234,text/html,"<html><body><div>Dear Customer,<br>
+<br>
+A credit transaction has been processed on your account.<br>
+Account: ******1234<br>
+Transaction Type: CREDIT<br>
+Amount: NGN 3,000,000.00<br>
+Transaction Date: 03-Jan-2027 09:00 WAT<br>
+Narration: Transfer from Export settlement<br>
+Reference: TXN100<br>
+Available Balance: NGN 7,585,000.00<br>
+<br>
+Thank you for banking with Bank A.<br>
+This is an automated message; do not reply.</div></body></html>
+"
+<incomplete-b2@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 17:00:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+Account: ******1234
+Transaction Type: DEBIT
+Amount: unavailable
+Transaction Date: 01-Jan-2027 16:59 WAT
+Reference: TXNINCOMPLETE2
+Narration: Transfer to Supplier
+"
+<hb095@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 15:37:00 +0100",Transaction Alert | DR | **5678,text/html,"<html><body><div>Transaction notification<br>
+<br>
+A/c No: XXXX5678<br>
+Withdrawal posted: ₦750,000.00<br>
+Value Date: 01/01/2027 03:35 PM WAT<br>
+Description: Freight services<br>
+Txn ID: HB095<br>
+Bal: ₦17,730,000.00<br>
+<br>
+Bank B electronic banking service.<br>
+Please do not respond to this email.</div></body></html>
+"
+<hb099@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 14:37:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Withdrawal posted: ₦3,260,000.00
+Value Date: 02/01/2027 02:35 PM WAT
+Description: Logistics Services Ltd
+Txn ID: HB099
+Bal: ₦15,770,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn103@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 15:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 500,000.00
+Transaction Date: 03-Jan-2027 15:00 WAT
+Narration: Transfer to Supplier
+Reference: TXN103
+Available Balance: NGN 4,835,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<resend-txn091-b2@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 08:00:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 200,000.00
+Transaction Date: 31-Dec-2026 16:00 WAT
+Narration: Transfer to Bank and operational fees
+Reference: TXN091
+Available Balance: NGN 2,655,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<txn095@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 16:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 350,000.00
+Transaction Date: 01-Jan-2027 16:00 WAT
+Narration: Transfer to Bank and operational fees
+Reference: TXN095
+Available Balance: NGN 4,105,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb092@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 09:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦2,400,000.00
+Value Date: 01/01/2027 09:05 AM WAT
+Description: Retail settlement
+Txn ID: HB092
+Bal: ₦17,280,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn092@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 09:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 1,500,000.00
+Transaction Date: 01-Jan-2027 09:00 WAT
+Narration: Transfer from ABC Trading
+Reference: TXN092
+Available Balance: NGN 4,155,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<unknown-b2@synthetic.example>,Bank B Notifications <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 17:00:00 +0100",Transaction Alert | CR | **7777,text/plain,"Transaction notification
+A/c No: XXXX7777
+Deposit received: ₦4,200,000.00
+Value Date: 02/01/2027 04:55 PM WAT
+Description: Customer payment
+Txn ID: HBUNMAPPED2
+"
+<hb094@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 13:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦3,100,000.00
+Value Date: 01/01/2027 01:05 PM WAT
+Description: Riverfront Distributors
+Txn ID: HB094
+Bal: ₦18,480,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn102@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 12:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 650,000.00
+Transaction Date: 03-Jan-2027 12:00 WAT
+Narration: Transfer from Trade customer
+Reference: TXN102
+Available Balance: NGN 5,335,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb101@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 09:37:00 +0100",Transaction Alert | DR | **5678,text/html,"<html><body><div>Transaction notification<br>
+<br>
+A/c No: XXXX5678<br>
+Withdrawal posted: ₦6,900,000.00<br>
+Value Date: 03/01/2027 09:35 AM WAT<br>
+Description: Vendor settlement<br>
+Txn ID: HB101<br>
+Bal: ₦15,870,000.00<br>
+<br>
+Bank B electronic banking service.<br>
+Please do not respond to this email.</div></body></html>
+"
+<incomplete-b-b2@synthetic.example>,Bank B Notifications <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 17:00:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+A/c No: XXXX5678
+Withdrawal posted: amount unreadable
+Value Date: 02/01/2027 04:55 PM WAT
+Description: Vendor payment
+Txn ID: HBINCOMPLETE2
+"
+<txn031@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 27 Dec 2026 10:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 500,000.00
+Transaction Date: 27-Dec-2026 10:00 WAT
+Narration: Transfer from Northern Grain Merchants
+Reference: TXN031
+Available Balance: NGN 1,025,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<resend-hb098-b2@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 18:00:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦1,200,000.00
+Value Date: 02/01/2027 12:05 PM WAT
+Description: Retail settlement
+Txn ID: HB098
+Bal: ₦19,030,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<hb097@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 09:37:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Withdrawal posted: ₦5,500,000.00
+Value Date: 02/01/2027 09:35 AM WAT
+Description: Wholesale supplier
+Txn ID: HB097
+Bal: ₦17,830,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<hb102@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 12:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦950,000.00
+Value Date: 03/01/2027 12:05 PM WAT
+Description: Retail settlement
+Txn ID: HB102
+Bal: ₦16,820,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn099@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 15:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 420,000.00
+Transaction Date: 02-Jan-2027 15:00 WAT
+Narration: Transfer to Fuel supplier
+Reference: TXN099
+Available Balance: NGN 4,585,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<failed-a-b2@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 18:00:00 +0100",Bank A Debit Attempt - unsuccessful - Acct *1234,text/plain,"Dear Customer,
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 5,000,000.00
+Transaction Date: 02-Jan-2027 17:59 WAT
+Narration: Transfer to Supplier
+Reference: TXNFAILED2
+Status: FAILED — insufficient funds. No funds were debited.
+"
+<txn083@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Thu, 31 Dec 2026 10:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 1,300,000.00
+Transaction Date: 31-Dec-2026 10:00 WAT
+Narration: Transfer from Northern Grain Merchants
+Reference: TXN083
+Available Balance: NGN 4,005,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb093@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 11:37:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Withdrawal posted: ₦1,900,000.00
+Value Date: 01/01/2027 11:35 AM WAT
+Description: Vendor settlement
+Txn ID: HB093
+Bal: ₦15,380,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn094@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 14:02:00 +0100",Bank A Credit Alert - Acct *1234,text/html,"<html><body><div>Dear Customer,<br>
+<br>
+A credit transaction has been processed on your account.<br>
+Account: ******1234<br>
+Transaction Type: CREDIT<br>
+Amount: NGN 900,000.00<br>
+Transaction Date: 01-Jan-2027 14:00 WAT<br>
+Narration: Transfer from Trade customer<br>
+Reference: TXN094<br>
+Available Balance: NGN 4,455,000.00<br>
+<br>
+Thank you for banking with Bank A.<br>
+This is an automated message; do not reply.</div></body></html>
+"
+<forward-hb087-b2@synthetic.example>,Monitoring Officer <monitoring@bas-finance.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 08:10:00 +0100",Fwd: Transaction Alert | CR | **5678,text/plain,"Forwarded for visibility.
+
+---------- Forwarded message ----------
+From: Bank B Alerts <notifications@bank-b.example>
+Date: Thu, 31 Dec 2026 12:07:00 +0100
+Subject: Transaction Alert | CR | **5678
+
+Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦6,100,000.00
+Value Date: 31/12/2026 12:05 PM WAT
+Description: Wholesale buyer
+Txn ID: HB087
+Bal: ₦21,330,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<forward-txn100-b2@synthetic.example>,Monitoring Officer <monitoring@bas-finance.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 19:00:00 +0100",Fwd: Bank A Credit Alert - Acct *1234,text/plain,"Forwarded for visibility.
+
+---------- Forwarded message ----------
+From: Bank A Alerts <alerts@bank-a.example>
+Date: Sun, 03 Jan 2027 09:02:00 +0100
+Subject: Bank A Credit Alert - Acct *1234
+
+<html><body><div>Dear Customer,<br>
+<br>
+A credit transaction has been processed on your account.<br>
+Account: ******1234<br>
+Transaction Type: CREDIT<br>
+Amount: NGN 3,000,000.00<br>
+Transaction Date: 03-Jan-2027 09:00 WAT<br>
+Narration: Transfer from Export settlement<br>
+Reference: TXN100<br>
+Available Balance: NGN 7,585,000.00<br>
+<br>
+Thank you for banking with Bank A.<br>
+This is an automated message; do not reply.</div></body></html>
+"
+<hb096@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 09:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦5,600,000.00
+Value Date: 02/01/2027 09:05 AM WAT
+Description: Global Trading Ltd
+Txn ID: HB096
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn093@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 11:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 600,000.00
+Transaction Date: 01-Jan-2027 11:00 WAT
+Narration: Transfer to Fuel supplier
+Reference: TXN093
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb098@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 12:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦1,200,000.00
+Value Date: 02/01/2027 12:05 PM WAT
+Description: Retail settlement
+Txn ID: HB098
+Bal: ₦19,030,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<hb103@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 15:37:00 +0100",Transaction Alert | DR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Withdrawal posted: ₦480,000.00
+Value Date: 03/01/2027 03:35 PM WAT
+Description: Maintenance
+Txn ID: HB103
+Bal: ₦16,340,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn098@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 13:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 800,000.00
+Transaction Date: 02-Jan-2027 13:00 WAT
+Narration: Transfer from Local sales
+Reference: TXN098
+Available Balance: NGN 5,005,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<txn096@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sat, 02 Jan 2027 09:02:00 +0100",Bank A Credit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A credit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: CREDIT
+Amount: NGN 2,200,000.00
+Transaction Date: 02-Jan-2027 09:00 WAT
+Narration: Transfer from Northern Grain Merchants
+Reference: TXN096
+Available Balance: NGN 6,305,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<txn095@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Fri, 01 Jan 2027 16:02:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 350,000.00
+Transaction Date: 01-Jan-2027 16:00 WAT
+Narration: Transfer to Bank and operational fees
+Reference: TXN095
+Available Balance: NGN 4,105,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb081@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Thu, 31 Dec 2026 08:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦1,800,000.00
+Value Date: 31/12/2026 08:05 AM WAT
+Description: Riverfront Distributors
+Txn ID: HB081
+Bal: ₦16,760,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
+<txn101@synthetic.example>,Bank A Alerts <alerts@bank-a.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 09:32:00 +0100",Bank A Debit Alert - Acct *1234,text/plain,"Dear Customer,
+
+A debit transaction has been processed on your account.
+Account: ******1234
+Transaction Type: DEBIT
+Amount: NGN 2,900,000.00
+Transaction Date: 03-Jan-2027 09:30 WAT
+Narration: Transfer to XYZ Suppliers
+Reference: TXN101
+Available Balance: NGN 4,685,000.00
+
+Thank you for banking with Bank A.
+This is an automated message; do not reply.
+"
+<hb100@synthetic.example>,Bank B Alerts <notifications@bank-b.example>,portfolio-alerts@bas-finance.example,"Sun, 03 Jan 2027 09:07:00 +0100",Transaction Alert | CR | **5678,text/plain,"Transaction notification
+
+A/c No: XXXX5678
+Deposit received: ₦7,000,000.00
+Value Date: 03/01/2027 09:05 AM WAT
+Description: Riverfront Distributors
+Txn ID: HB100
+Bal: ₦22,770,000.00
+
+Bank B electronic banking service.
+Please do not respond to this email.
+"
